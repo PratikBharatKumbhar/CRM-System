@@ -140,18 +140,31 @@ The frontend will start on:
 http://localhost:5173
 ```
 
-## Screenshots
+## 📸 Screenshots
 
-> Screenshots will be added soon.
+### Login Page
+![Login](screenshots/Login.png)
 
-- Login Page
-- Dashboard
-- Customers
-- Leads
-- Opportunities
-- Tasks
-- Users
-- Profile
+### Dashboard
+![Dashboard](screenshots/Dashboard.png)
+
+### Customers
+![Customers](screenshots/Customers.png)
+
+### Leads
+![Leads](screenshots/Leads.png)
+
+### Opportunities
+![Opportunities](screenshots/Opportunities.png)
+
+### Tasks
+![Tasks](screenshots/Tasks.png)
+
+### Users
+![Users](screenshots/Users.png)
+
+### Profile
+![Profile](screenshots/Profile.png)
 
 ## Future Enhancements
 
