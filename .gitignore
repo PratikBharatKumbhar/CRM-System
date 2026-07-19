@@ -1,0 +1,42 @@
+# ===========================
+# Spring Boot / Java
+# ===========================
+
+**/target/
+**/.settings/
+**/.classpath
+**/.project
+
+# IntelliJ
+**/.idea/
+**/*.iml
+
+# VS Code
+.vscode/
+
+# Maven wrapper jar
+**/.mvn/wrapper/maven-wrapper.jar
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# ===========================
+# React
+# ===========================
+
+crm-frontend/node_modules/
+crm-frontend/dist/
+
+# Environment files
+.env
+.env.*
+
+# ===========================
+# Temporary files
+# ===========================
+
+*.tmp
